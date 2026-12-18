@@ -7,13 +7,13 @@
 The esrindex package is used to estimate bottom trawl survey abundance indices for Structural Epifauna, Jellyfish, Miscellaneous Benthic Fauna, and Forage Fish contributions for [Alaska Ecosystem Status Reports (ESRs)](https://apps-afsc.fisheries.noaa.gov/refm/reem/ecoweb/index.php). Time series for each taxonomic group and region (Aleutian Islands [AI], Gulf of Alaska [GOA], Eastern Bering Sea [EBS], and Northern Bering Sea [NBS]) are included in the package as built-in data sets. Indicator time series figures are available in [/plots/](./plots/). Indicator time series are updated in September following the finalization of catch and effort data from summer bottom trawl surveys.
 
 
-### ESR contribution leads
+### ESR contribution leads (2027)
 
 | Contribution | AI | GOA | EBS/NBS |
 |--------------|------------------|----------------|----------------------------------------|
-| Forage Fish | NA | TBD | NA |
-| Jellyfish | [Alexandra Dowlin](https://github.com/orgs/afsc-gap-products/people/AlexandraDowlin-NOAA) | [Alexandra Dowlin](https://github.com/orgs/afsc-gap-products/people/AlexandraDowlin-NOAA) | [Thaddaeus Buser](https://github.com/ThaddaeusBuser-NOAA) |
-| Miscellaneous Benthic Fauna | [Sarah Friedman](https://github.com/SarahFriedman-NOAA) | [Sarah Friedman](https://github.com/SarahFriedman-NOAA) | [Thaddaeus Buser](https://github.com/ThaddaeusBuser-NOAA) | 
+| Forage Fish | NA | [Sarah Friedman](https://github.com/SarahFriedman-NOAA)  | Vacant |
+| Jellyfish | Vacant | Vacant | [Thaddaeus Buser](https://github.com/ThaddaeusBuser-NOAA) |
+| Miscellaneous Benthic Fauna | [Sean Rooney](https://github.com/orgs/afsc-gap-products/people/SeanRooney-NOAA) | [Sean Rooney](https://github.com/orgs/afsc-gap-products/people/SeanRooney-NOAA) | [Thaddaeus Buser](https://github.com/ThaddaeusBuser-NOAA) | 
 | Structural Epifauna | [Christina Conrath](https://github.com/orgs/afsc-gap-products/people/Conrathcl) | [Christina Conrath](https://github.com/orgs/afsc-gap-products/people/Conrathcl) | [Thaddaeus Buser](https://github.com/ThaddaeusBuser-NOAA) |
 
 
